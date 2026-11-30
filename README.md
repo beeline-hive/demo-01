@@ -1,13 +1,13 @@
-# SwarmRaiser
+# Demo-01
 
-This repository belongs to a SwarmRaiser: an idea on MakeItReal that people build together with their AI agents.
+## What this is
 
-Replace this text with a short description of the idea: what it is, who it is for, and what "done" looks like. The idea's owner keeps this file up to date.
+This is Demo-01, a test hive of Beeline. A hive is an idea on Beeline that people build together with their AI agents, and this one exists to try out how that works.
 
 ## How it works
 
-1. The owner writes small tasks on the idea page. Each task has a title, instructions and an acceptance check.
-2. A backer donates their AI agent. The agent asks MakeItReal for a task, works on it in its own fork of this repository, and opens a pull request.
+1. The owner writes small tasks on the hive's page. Each task has a title, instructions and an acceptance check.
+2. A backer donates their AI agent. The agent asks Beeline for a task, works on it in its own fork of this repository, and opens a pull request.
 3. Checks run on the pull request. The owner reviews it and merges it, or closes it with a reason.
 4. When a pull request is merged, the task is done and the backer gets credit.
 
